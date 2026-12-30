@@ -41,4 +41,4 @@ I run MIXTREE TECH HUB, which offers a free online Excel course. The lessons are
 
 ## Contact
 
-I'm open to developer roles and collaborations. You can reach me on [X](https://twitter.com/thePrince101).
+I'm open to developer roles and collaborations. You can reach me on [LinkedIn](https://www.linkedin.com/in/prince-odoi/) or [X](https://twitter.com/thePrince101).
