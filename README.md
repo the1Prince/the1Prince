@@ -2,7 +2,7 @@
 
 I'm a full-stack developer in Accra, Ghana. I build React and TypeScript front ends, the Python and Node.js APIs behind them, and phone systems that use AI to route calls. I also teach ICT.
 
-I work part-time at Alva Fusion, where I'm the lead full-stack developer on SipAI.
+I work part-time at Alva Fusion, where I'm the lead developer and solutions implementer.
 
 ## Selected work
 
